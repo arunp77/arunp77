@@ -20,7 +20,7 @@ https://github.com/DenverCoder1/readme-typing-svg
 ------>
 <!----- 👋 Hi, I’m <b>Arun Kumar Pandey</b> (Hallo, ich bin Arun Kumar Pandey).<br> /-----> 
 
-<h1 align="center">Hi 👋, I'm Arun Kumar Pandey</h1>
+<!-- <h1 align="center">Hi 👋, I'm Arun Kumar Pandey</h1> -->
 
 <button class="button"><a href="https://arunp77.github.io/" target="_blanck">Click here to see my portfolio 🔗</a></button>
 
